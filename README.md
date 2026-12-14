@@ -2,6 +2,8 @@
 
 I’m a student from Slovakia. I build games, tools and experiments, often with AI agents, mostly to see if I can.
 
+My website is [adriansliacky.sk](https://adriansliacky.sk/), a 3D room with a wall of lava lamps.
+
 **Some of it**
 - [Editor máp 2](https://em.adriansliacky.sk/): a Slovak school map game from 2010, rebuilt for the browser. Free, in Slovak and English.
 - [Advent of Code](https://github.com/adriansliacky/adventofcode): my solutions in Python, 2022 to 2024.
